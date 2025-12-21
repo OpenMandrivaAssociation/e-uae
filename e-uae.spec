@@ -21,6 +21,11 @@ Source10:	%{name}.rpmlintrc
 Patch4:		uae-0.8.25-20040302-libscg.patch
 Patch7:		e-uae-0.8.29-WIP4-sdlkeys-wahcade.patch
 Patch8:		e-uae-fix-string-format-bug.patch
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	x11-data-xkbdata
 BuildRequires:	attr-devel
 BuildRequires:	pkgconfig(cairo)
