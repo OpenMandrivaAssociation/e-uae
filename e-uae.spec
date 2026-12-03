@@ -11,7 +11,7 @@
 Summary:	A software emulation of the Amiga system
 Name:		e-uae
 Version:	0.8.29
-Release:	2.%{wiprel}.2
+Release:	2.%{wiprel}.3
 License:	GPLv2+
 Group:		Emulators
 Url:		https://sourceforge.net/projects/uaedev/
