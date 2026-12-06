@@ -65,9 +65,9 @@ such as Linux, Mac OS X and BeOS.]
 
 %prep
 %setup -q -n e-uae-%{version}-%{wiprel} -a1
-%patch4 -p1 -b .libscg
-%patch7
-%patch8
+%patch 4 -p1 -b .libscg
+%patch 7
+%patch 8
 
 %build
 %if %{build_scsi}
